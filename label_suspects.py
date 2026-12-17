@@ -16,10 +16,10 @@ from pathlib import Path
 
 import pandas as pd
 
-REG_DIR = Path("C:/Users/zaina/Segmentation project/U-Net/raw_nii_masks/rat_full_scans")
-LOG_CSV = REG_DIR / "registration_log_all.csv"   # in label_suspects.py, where REG_DIR is a Path
+REG_DIR = Path("path/to/U-Net/raw_nii_masks/rat_full_scans")
+LOG_CSV = REG_DIR / "registration_log.csv"
 INVENTORY_CSV = REG_DIR / "inventory.csv"
-DUPLICATES_JSON = Path("C:/Users/zaina/Segmentation project/U-Net/raw_nii_masks/rat_full_masks/duplicates.json")
+DUPLICATES_JSON = REG_DIR / "duplicates.json"
 TEST_RESULTS = None      # optional: path to a test_results csv, to see how flags relate to Dice
 SCALE_TOL = 0.06         # |scale - protocol median| above this -> suspect
 VOLUME_TOL = 0.25        # mask volume more than 25% off the protocol median -> suspect

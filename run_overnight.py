@@ -7,8 +7,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import train_unet_2d_final as tu
 
-SLICES_DIR = "C:/Users/zaina/Segmentation project/U-Net/maskslices_dedup"
-RUNS_DIR = "C:/Users/zaina/Segmentation project/U-Net/unet_runs/"
+SLICES_DIR = "path/to/U-Net/maskslices_dedup"
+RUNS_DIR = "path/to/U-Net/unet_runs/"
 JOBS = [
     ("B_clean_25d_v2",      dict(EXCLUDE_SUSPECTS=True,  USE_25D=True)),
     ("C_clean_2d",       dict(EXCLUDE_SUSPECTS=True,  USE_25D=False)),   # bonus, if time allows

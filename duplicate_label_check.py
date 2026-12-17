@@ -17,15 +17,12 @@ import numpy as np
 import nibabel as nib
 import pandas as pd
 
-REG_DIR = "C:/Users/zaina/Segmentation project/U-Net/raw_nii_masks/rat_full_scans"
-DUP_JSON = "C:/Users/zaina/Segmentation project/U-Net/raw_nii_masks/rat_full_masks/duplicates.json"
-LOG_CSV = os.path.join(REG_DIR, "registration_log_all.csv")
+REG_DIR = "path/to/U-Net/raw_nii_masks/rat_full_scans"
+DUP_JSON = os.path.join(REG_DIR, "duplicates.json")
+LOG_CSV = os.path.join(REG_DIR, "registration_log.csv")
 SUSPECTS_CSV = os.path.join(REG_DIR, "label_suspects.csv")
-MASK_ROOTS = [
-    "C:/Users/zaina/Segmentation project/U-Net/raw_nii_masks/rat_full_scans",
-    "C:/Users/zaina/Segmentation project/U-Net/raw_nii_masks/rat_full_masks",
-]
-MASK_DIRS = ["masks_3d", "masks_3d_flagged"]
+MASK_ROOTS = [REG_DIR]DIRS = ["masks_3d", "masks_3d_flagged"]
+
 AGREE = 0.95
 UPDATE_KEEPERS = True
 

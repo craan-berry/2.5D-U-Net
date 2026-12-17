@@ -771,10 +771,10 @@ def run_batch(input_dir, template_path, atlas_path, output_dir, label_desc=None)
 
 
 if __name__ == "__main__":
-    RAW_INPUTS_DIR = "C:/Users/zaina/Segmentation project/U-Net/raw_nii/multirat_nii"
-    OUTPUT_CLEAN_DIR = "C:/Users/zaina/Segmentation project/U-Net/raw_nii_masks/rat_full_masks"
+    RAW_INPUTS_DIR = "path/to/U-Net/raw_nii/multirat_nii"
+    OUTPUT_CLEAN_DIR = "path/to/U-Net/raw_nii_masks/rat_full_scans"
 
-    WHS_T2_TEMPLATE = "C:/Users/zaina/Segmentation project/U-Net/WHS_SD_rat_T2star_v1.01.nii.gz"
-    WHS_LABEL_MAP = "C:/Users/zaina/Segmentation project/U-Net/WHS_SD_rat_atlas_v4.01.nii/WHS_SD_rat_atlas_v4.01.nii"
+    WHS_T2_TEMPLATE = "path/to/U-Net/WHS_SD_rat_T2star_v1.01.nii.gz"
+    WHS_LABEL_MAP = "path/to/U-Net/WHS_SD_rat_atlas_v4.01.nii/WHS_SD_rat_atlas_v4.01.nii"
 
     run_batch(RAW_INPUTS_DIR, WHS_T2_TEMPLATE, WHS_LABEL_MAP, OUTPUT_CLEAN_DIR, WHS_LABEL_DESC)

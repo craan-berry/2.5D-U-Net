@@ -136,14 +136,14 @@ All three runs improved quickly for about 10 epochs, then levelled off, with no 
 pip install torch numpy scipy matplotlib nibabel pandas SimpleITK tqdm
 ```
 
-Download the scans and the Waxholm atlas v4.01 with its T2* template. Paths are set inside each script, so edit them first. Then run in this order:
+Download the scans and the Waxholm atlas v4.01 with its T2* template. Paths are set inside each script. Replace `path/to/` with your own location before running. Then run in this order:
 
 | Step | Script | Notes |
 |---|---|---|
-| 1 | `raw_nii_premask_clause.py` | Set `INVENTORY_ONLY = False` |
-| 2 | `find_duplicates.py` | Set `LOG_CSV` to the log from step 1. Writes `duplicates.json` |
-| 3 | `duplicate_label_check.py` | Set `LOG_CSV` to the log from step 1 |
-| 4 | `label_suspects.py` | Set `LOG_CSV` to the log from step 1 |
+| 1 | `raw_nii_premask_clause.py` | Writes the images, masks and `registration_log.csv` |
+| 2 | `find_duplicates.py` | Writes `duplicates.json` |
+| 3 | `duplicate_label_check.py` | Keeps the best copy of each duplicate |
+| 4 | `label_suspects.py` | Writes `label_suspects.json` |
 | 5 | `make_hypothalamus_slices.py` | Writes the `.npz` splits and `metadata.json` |
 | 6 | `run_overnight.py` | Trains and tests runs B and C. For run A, add a job with `EXCLUDE_SUSPECTS=False, USE_25D=False` |
 

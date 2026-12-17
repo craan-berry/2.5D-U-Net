@@ -20,7 +20,7 @@ The anatomical scans come from public rat MRI datasets on OpenNeuro:
 
 | Dataset | Accession | Licence |
 |---|---|---|
-| MultiRat_rest | [ds004114](https://doi.org/10.18112/openneuro.ds004114.v1.0.0) | See dataset page |
+| MultiRat_rest | [ds004114](https://doi.org/10.18112/openneuro.ds004114.v1.0.0) | CC0|
 | StandardRat | [ds004116](https://doi.org/10.18112/openneuro.ds004116.v1.0.0) | CC0 |
 
 After quality checks and removal of duplicates:

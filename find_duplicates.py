@@ -26,8 +26,8 @@ from collections import defaultdict
 import numpy as np
 import nibabel as nib
 
-RAW_DIR = "C:/Users/zaina/Segmentation project/U-Net/raw_nii/multirat_nii"
-REG_DIR = "C:/Users/zaina/Segmentation project/U-Net/raw_nii_masks/rat_full_masks"
+RAW_DIR = "path/to/U-Net/raw_nii/multirat_nii"
+REG_DIR = "path/to/U-Net/raw_nii_masks/rat_full_scans"
 LOG_CSV = os.path.join(REG_DIR, "registration_log.csv")
 OUT_JSON = os.path.join(REG_DIR, "duplicates.json")
 EXCLUDE_PATTERNS = ["bold", "func", "sbref"]

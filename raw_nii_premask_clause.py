@@ -53,7 +53,7 @@ WHS_LABEL_DESC = None
 SAVE_ORIENTATION_QC = True      # keep on for the pilot (new protocol groups), off for the full run
 
 # ----------------------------- batch -----------------------------
-INVENTORY_ONLY = True
+INVENTORY_ONLY = False
 N_WORKERS = 4
 THREADS_PER_WORKER = max(1, (os.cpu_count() or 4) // N_WORKERS)
 INCLUDE_PATTERN = ""            # keep whatever value worked in your inventory run

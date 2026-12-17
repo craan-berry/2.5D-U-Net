@@ -27,7 +27,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-SCANS_DIR = "C:/Users/zaina/Segmentation project/U-Net/raw_nii_masks/rat_full_scans"
+SCANS_DIR = "path/to/U-Net/raw_nii_masks/rat_full_scans"
 
 # ----------------------------- settings -----------------------------
 EVALUATE_ONLY = False
@@ -422,5 +422,5 @@ def run(slices_dir, out_dir):
 
 
 if __name__ == "__main__":
-    run("C:/Users/zaina/Segmentation project/U-Net/maskslices_dedup",
-        "C:/Users/zaina/Segmentation project/U-Net/unet_runs/test_run")
+    run("path/to/U-Net/maskslices_dedup",
+        "path/to/U-Net/unet_runs/test_run")

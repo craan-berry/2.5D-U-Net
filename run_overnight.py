@@ -2,8 +2,9 @@
 import sys
 import time
 import traceback
+from pathlib import Path
 
-sys.path.insert(0, "C:/Users/zaina/Segmentation project/U-Net/clause_code")
+sys.path.insert(0, str(Path(__file__).parent))
 import train_unet_2d_final as tu
 
 SLICES_DIR = "C:/Users/zaina/Segmentation project/U-Net/maskslices_dedup"

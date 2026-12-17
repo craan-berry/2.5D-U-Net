@@ -44,7 +44,7 @@ MIN_GAP_MM = 0.5             # minimum A-P distance between kept slices; thins o
 BINARIZE = False             # merge all labels into one
 SPLIT = (0.70, 0.15, 0.15)   # train / val / test, by subject
 SEED = 42
-DUPLICATES_JSON = "C:/Users/zaina/Segmentation project/U-Net/raw_nii_masks/rat_full_masks/duplicates.json"  # None to skip
+DUPLICATES_JSON = "path/to/U-Net/raw_nii_masks/rat_full_scans/duplicates.json"  # None to skip
 DROP_DUPLICATE_COPIES = True  # False only for the out-of-fold label check
 
 SUBJECT_ALIAS = {}
@@ -264,8 +264,8 @@ def run(image_dir, mask_dir, out_dir):
 
 
 if __name__ == "__main__":
-    IMAGE_DIR = "C:/Users/zaina/Segmentation project/U-Net/raw_nii_masks/rat_full_scans/images_3d"
-    MASK_DIR = "C:/Users/zaina/Segmentation project/U-Net/raw_nii_masks/rat_full_scans/masks_3d"
-    OUTPUT_DIR = "C:/Users/zaina/Segmentation project/U-Net/maskslices_dedup"
+    IMAGE_DIR = "path/to/U-Net/raw_nii_masks/rat_full_scans/images_3d"
+    MASK_DIR = "path/to/U-Net/raw_nii_masks/rat_full_scans/masks_3d"
+    OUTPUT_DIR = "path/to/U-Net/maskslices_dedup"
 
     run(IMAGE_DIR, MASK_DIR, OUTPUT_DIR)
